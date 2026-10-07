@@ -39,7 +39,7 @@ const Cruises: React.FC = () => (
           image={andreaImg}
           title="Short Dinner In Andrea Cruise 4 Stars"
           description="Explore the Nile with a short dinner cruise."
-          link="/tour-detail/6"
+          link="/tour-detail/7"
           include="car + rep + Dinner + entry fees + water"
           price="40$"
         />
@@ -47,7 +47,7 @@ const Cruises: React.FC = () => (
           image={nilephornImg}
           title="Chill Short Dinner In Nile Pharons 5 Stars"
           description="Enjoy a relaxing evening on the Nile Pharons."
-          link="/tour-detail/7"
+          link="/tour-detail/8"
           include="car + rep + Dinner + entry fees + water"
           price="60$"
         />
@@ -55,7 +55,7 @@ const Cruises: React.FC = () => (
           image={nilemaxImg}
           title="Luxury Dinner in Maxim Cruise 5 Stars"
           description="Experience luxury dining aboard the Maxim cruise."
-          link="/tour-detail/8"
+          link="/tour-detail/9"
           include="car + rep + Dinner + entry fees + water"
           price="100$"
         />

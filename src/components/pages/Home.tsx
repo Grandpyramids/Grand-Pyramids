@@ -33,7 +33,7 @@ const Home: React.FC = () => (
         description="Enjoy with safari Around Desert."
         include="include: car + rep + entry tickets + water"
         price="50$"
-        link="/tour-detail/2"
+        link="/tour-detail/3"
       />
       <TourCard
         image={andreaImg}
@@ -41,7 +41,7 @@ const Home: React.FC = () => (
         description="Explore the Nile with a short dinner cruise."
         include="include: car + rep + lunch + entry tickets + water"
         price="40$"
-        link="/tour-detail/6"
+        link="/tour-detail/7"
       />
       <TourCard
         image={transferImg}
@@ -49,13 +49,13 @@ const Home: React.FC = () => (
         description="Transfer with modern cars and choose the features."
         include="include: car + guide + water"
         price="35$-50$"
-        link="/tour-detail/5"
+        link="/tour-detail/6"
       />
     </div>
 
     <footer className="site-footer">
       <div className="footer-container">
-        <p>&copy; 2026 Anubis Tours. All rights reserved.</p>
+        <p>&copy; 2026 Grand Pyramids. All rights reserved.</p>
       </div>
     </footer>
   </>
