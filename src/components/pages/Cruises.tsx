@@ -41,7 +41,7 @@ const Cruises: React.FC = () => (
           description="Explore the Nile with a short dinner cruise."
           link="/tour-detail/7"
           include="car + rep + Dinner + entry fees + water"
-          price="40$"
+          price="42$"
         />
         <TourCard
           image={nilephornImg}
@@ -49,7 +49,7 @@ const Cruises: React.FC = () => (
           description="Enjoy a relaxing evening on the Nile Pharons."
           link="/tour-detail/8"
           include="car + rep + Dinner + entry fees + water"
-          price="60$"
+          price="84$"
         />
         <TourCard
           image={nilemaxImg}
@@ -57,10 +57,14 @@ const Cruises: React.FC = () => (
           description="Experience luxury dining aboard the Maxim cruise."
           link="/tour-detail/9"
           include="car + rep + Dinner + entry fees + water"
-          price="100$"
+          price="90$"
         />
       </div>
     </section>
+           <p className="contact">
+   <h3 className="sup">📧 For more support, email us at :</h3>{" "}
+  <a  href="mailto:grandpyramids00@gmail.com">grandpyramids00@gmail.com</a>
+</p>
   </div>
 );
 

@@ -44,7 +44,7 @@ const Tours: React.FC = () => (
           title="Pyramids of Giza"
           description="Explore the ancient wonders of the world."
           include="include: car + guide + lunch + entry tickets + water"
-          price="60$"
+          price="80$"
           link="/tour-detail/1"
         />
           <TourCard
@@ -61,7 +61,7 @@ const Tours: React.FC = () => (
           title="1 Hour Quad Bike"
           description="Enjoy with safari Around Desert."
           include="include: car + rep + entry tickets + water"
-          price="50$"
+          price="42$"
           link="/tour-detail/3"
         />
         <TourCard
@@ -69,7 +69,7 @@ const Tours: React.FC = () => (
           title="Cairo Museum"
           description="Discover ancient artifacts and history."
           include="include: car + guide + entry tickets + water"
-          price="75$"
+          price="70$"
           link="/tour-detail/4"
         />
         <TourCard
@@ -77,7 +77,7 @@ const Tours: React.FC = () => (
           title="1 Hour Falucaa"
           description="Sail with beautiful small Falucaa around the Nile River."
           include="include: car + rep + lunch + entry tickets + water"
-          price="40$"
+          price="47$"
           link="/tour-detail/5"
         />
         <TourCard
@@ -85,7 +85,7 @@ const Tours: React.FC = () => (
           title="Transfer From Hotel to Airport or Around City"
           description="Transfer with modern cars and choose the features."
           include="include: car + Rep + water"
-          price="35$-50$"
+          price="35$"
           link="/tour-detail/6"
         />
 
@@ -93,13 +93,18 @@ const Tours: React.FC = () => (
           image={am9}
           title="Saqqara Memphis and Dahshur Pyramids Day Tour"
           description="Step beyond the famous Giza Plateau and uncover Egypt’s Old Kingdom legacy."
-          include="include: Car + Guide + Entry Fees + Trandational Egyptian Lunch + Water"
-          price="135$"
+          include="include: Car + Guide + Entry Fees + Trandational Village Egyptian Lunch + Water"
+          price="114$"
           link="/tour-detail/11"
         />
       </div>
     </section>
+           <p className="contact">
+   <h3 className="sup">📧 For more support, email us at :</h3>{" "}
+  <a  href="mailto:grandpyramids00@gmail.com">grandpyramids00@gmail.com</a>
+</p>
   </div>
+  
 );
 
 export default Tours;

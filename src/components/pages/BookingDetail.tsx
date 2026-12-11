@@ -91,7 +91,10 @@ const BookingDetail: React.FC = () => {
           Mr. Emad (+201149245818)
         </label>
       </div>
-
+       <h2>Note:</h2>
+          <p>the price will change if you  edit the standard include (English Guide)  and type in include how much pax's and your note change , then we finish confirmed the last 
+        
+            <span className="WHATS">price on Whatsapp</span> </p>
       <button className="confirm-btn" onClick={handleConfirm}>
         Confirm Booking
       </button>

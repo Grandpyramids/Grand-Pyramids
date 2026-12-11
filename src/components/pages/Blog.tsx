@@ -7,7 +7,7 @@ const Blog: React.FC = () => {
       <p>
         Instagram:{" "}
         <a
-          href="https://www.instagram.com/3mad_ezzat5?stkn=aXpxbGN3ZjJ0aDkz"
+          href="https://www.instagram.com/grandpyramidss?evlk=MTNvbWt5azM4cmVibA=="
           target="_blank"
           rel="noopener noreferrer"
         >

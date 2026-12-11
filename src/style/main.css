@@ -193,6 +193,38 @@ body {
   overflow: hidden;
 }
 
+.email a {
+  color: #f74e00;
+  text-decoration: none;
+padding-left: 10px;
+font-family: 'Times New Roman', Times, serif;
+font-size: 21px;
+}
+.email p {
+ font-size: border ;
+padding-top: 20px;
+font-size: large;
+}
+
+.WHATS {
+  padding-left: 7PX;
+}
+
+.sup {
+  text-align: center;
+  padding-top: 20px;
+  padding-right: 10px;
+}
+.contact a{
+    color: #f74e00;
+  text-decoration: none;
+text-align: center;
+padding-left: 775px;
+padding-bottom: 20px;
+font-family: 'Times New Roman', Times, serif;
+font-size: 21px;
+}
+
 .about-hero h2 {
   font-size: 2.5em;
   color: #dd4803;

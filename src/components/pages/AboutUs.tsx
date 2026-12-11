@@ -74,6 +74,10 @@ const AboutUs: React.FC = () => {
           <button onClick={() => handleSendReview("Emad")}>
             Send to Mr. Emad
           </button>
+          <p className="email">
+  📧 For more support, email us at :{" "}
+  <a  href="mailto:grandpyramids00@gmail.com">grandpyramids00@gmail.com</a>
+</p>
         </div>
       </div>
     </section>
