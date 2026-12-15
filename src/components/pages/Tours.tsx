@@ -1,7 +1,7 @@
 import React from "react";
 import TourCard from "../TourCard";
 import { Link } from "react-router-dom";
-import anubisLogo from "../../assets/images/granfpyrmidslast.png";
+import anubisLogo from "../../assets/images/grandpyramidswhite.jpeg";
 import fastVid from "../../assets/images/fast.mp4";
 import gizaImg from "../../assets/images/giza-pyramid.jpg";
 import safariImg from "../../assets/images/safari.jpg";
